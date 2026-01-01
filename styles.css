@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 8vh;
+    background-color: #ff0000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2vw;
+    box-shadow: 0 0.2vh 0.5vh rgba(0,0,0,0.1);
+    border: 0.3vw solid #000;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border: 0.2vw solid white;
+    border-radius: 2vw;
+    gap: 2vw;
+    font-weight: bold;
+    font-size: 1.2vw;
+}
+
+.header-center {
+    flex: 1;
+    max-width: 50vw;
+    background-color: white;
+    height: 60%;
+    border-radius: 2vw;
+    margin: 0 2vw;
+    border: 0.2vw solid white;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 1.5vw;
+    font-size: 1.2vw;
+    background-color: white;
+    border: 0.2vw solid white;
+}
+
+.sidebar {
+    position: fixed;
+    top: 8vh;
+    left: 0;
+    width: 15vw;
+    height: 92vh;
+    background-color: #00ff00;
+    border: 0.3vw solid #000;
+    border-top: none;
+}
+
+.sidebar1 {
+    background-color: #ff6600;
+}
+
+.sidebar2 {
+    background-color: #ffff00;
+}
+
+.sidebar3{
+    background-color: #ff00ff;
+}
+
+.sidebar-item {
+    padding: 2vh 1.5vw;
+}
+
+.main {
+    margin-left: 15vw;
+    margin-top: 8vh;
+    width: 85vw;
+    min-height: 92vh;
+    background-color: white;
+    padding: 2vh 2vw;
+    border: 0.3vw solid #000;
+
+}
+
+.video-card {
+    background-color: #ffff00;
+    border-radius: 1vw;
+    overflow: hidden;
+    border: 0.2vw solid #000;
+    width: 20vw;
+    margin: 1vh 0.75vw;
+    flex: 0 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    margin: -1vh -0.75vw;
+}
+
+.video {
+    width: 100%;
+    height: 15vh;
+    background: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.5vw;
+    font-weight: bold;
+}
+
+.video-info {
+    padding: 1.5vh 1vw;
+    color: #000;
+}
+
+.video-title {
+    font-weight: bold;
+    font-size: 1vw;
+}
+
+.video-channel {
+    font-size: 0.9vw;
+}
+
+.video-views {
+    font-size: 0.7vw;
+}
+
+
